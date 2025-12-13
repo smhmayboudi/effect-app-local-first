@@ -35,8 +35,6 @@
     "module": "NodeNext",
     "incremental": true,
     "removeComments": false,
-    "plugins": [{ "name": "@effect/language-service" }],
-    "verbatimModuleSyntax": true,
-    "noImplicitOverride": true
+    "plugins": [{ "name": "@effect/language-service" }]
   }
 }
